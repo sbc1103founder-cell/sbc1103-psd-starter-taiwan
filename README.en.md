@@ -4,7 +4,13 @@
 
 # SBC1103-PSD Starter — Taiwan (English summary)
 
-Set up your own SBC1103-PSD personal-service agent with Muse, a dedicated Gmail, and Google Sheets. No coding; enter your information once and reuse it automatically. The Traditional Chinese guide is canonical; this page is a summary.
+Set up your own SBC1103-PSD personal-service agent with an AI agent, a dedicated Gmail, and Google Sheets. No coding; enter your information once and reuse it automatically. The Traditional Chinese guide is canonical; this page is a summary.
+
+## Growing together, patiently and openly
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together. 
+
+SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another. 
 
 ## First, plainly: Muse cannot read or reply on LINE
 
