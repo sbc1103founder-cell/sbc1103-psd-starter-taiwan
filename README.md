@@ -71,3 +71,11 @@ WhatsApp 只是可選的方便管道：如果你的帳號出現 Muse 連接選�
 - SBC1103-PSD Starter（國際版指南）：https://github.com/sbc1103founder-cell/sbc1103-psd-starter
 - 官方網站：https://www.sbc1103.org
 - 隱私政策：https://www.sbc1103.org/privacy-policy
+
+## Optional: the SBC1103 app
+
+The free **SBC1103 app** is an optional companion that walks you through setup in five short pages: fill in four fields once, review your choices, then send one complete setup packet to Muse — no copying between apps. It has no account of its own, collects no data, and keeps your entries only on your phone. Using the app is optional; this guide works without it.
+
+- **Android:** download the current **v1.0.8 APK** from GitHub Releases: https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8 — install only from this official link, never from a file sent in a chat.
+- **Google Play closed testing:** to become a tester, email sbc1103founder@gmail.com from the Google account you use on Google Play and ask to be added as a closed tester.
+- **iOS:** submitted and in App Review; the App Store link will be added here after approval.
