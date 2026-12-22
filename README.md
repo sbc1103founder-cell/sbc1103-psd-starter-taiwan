@@ -99,6 +99,10 @@ WhatsApp 只是可選的方便管道：如果你的帳號出現 Muse 連接選�
 - 官方網站：https://www.sbc1103.org
 - 隱私政策：https://www.sbc1103.org/privacy-policy
 
+## 授權
+
+除非另有說明，原始碼與參考實作均依 [Apache License 2.0](https://github.com/sbc1103founder-cell/sbc1103-psd/blob/main/LICENSE) 授權。SBC1103-PSD 協議、規格、文件與範本均依 CC BY 4.0 授權（見 [LICENSE-DOCS](LICENSE-DOCS)）。這些授權不授予使用 SBC1103-PSD 名稱或標誌的權利，也不授予聲稱符合 SBC1103-PSD 協議的權利；見 [TRADEMARK.md](TRADEMARK.md)。
+
 ## 可選：SBC1103 應用程式
 
 免費的 SBC1103 應用程式是可選的輔助工具：輸入一次資訊、確認預設值，再將一個設定包傳送給您的 AI 代理。您不需要此應用程式也能加入——上方 QR 表單即可。Android v1.0.8 APK 只能從本指南的官方連結安裝，切勿安裝聊天中傳送的檔案。如要成為 Google Play 封閉測試者，請用您在 Google Play 使用的 Google 帳戶寄信至 sbc1103founder@gmail.com。iOS 版正在 Apple 審查中。它沒有自己的帳戶、不收集資料，您的輸入只保留在您的手機上。
