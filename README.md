@@ -14,6 +14,8 @@
 
 **Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
 
+**觀看影片：** [用 QR 碼加入 SBC1103 — 掃描、填寫、複製、貼上](https://youtu.be/CiTTweNIBqI)
+
 **已驗證的 AI 代理**，可以完成 SBC1103 的工作——經您批准讀取和傳送電子郵件、維護試算表目錄、按計劃或在郵件到達時檢查，並記住您的規則：Muse（已為 SBC1103 驗證）；ChatGPT Work（Gmail 觸發需 Plus 或更高版本）；Claude（排程任務需付費方案）；Gemini（Tasks / Workspace 代理）；Microsoft Copilot Cowork（需 Microsoft 365 Copilot 授權）；Manus；Perplexity Computer；Grok Bot；WorkBuddy（電腦必須保持開機）。如果其他代理具備同樣的能力，也可以使用。大多數代理每小時或在郵件到達時檢查，而不是每 10 分鐘；產生的提示詞會要求使用最接近的支援間隔。
 
 **把一鍵複製包傳送給您的 AI 代理後，接下來會發生什麼？**
